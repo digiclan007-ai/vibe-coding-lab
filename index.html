@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#10100f" />
+    <meta name="description" content="Akhil — digital marketing, project management and technology." />
+    <title>Akhil — Portfolio</title>
+  </head>
+  <body>
+    <div class="noise" aria-hidden="true"></div>
+    <header class="site-header">
+      <a class="brand" href="#home" aria-label="Akhil home">AK<span>.</span></a>
+      <nav aria-label="Main navigation">
+        <a href="#about">About</a><a href="#projects">Projects</a><a href="#skills">Skills</a><a href="#workflow">Workflow</a>
+      </nav>
+      <a class="header-contact" href="#contact">Let's talk <span>↗</span></a>
+      <button class="menu-toggle" aria-label="Toggle navigation" aria-expanded="false">☰</button>
+    </header>
+    <main>
+      <section class="hero section" id="home">
+        <div class="hero-copy">
+          <p class="eyebrow"><span class="status-dot"></span> DIGITAL · PROJECTS · TECHNOLOGY</p>
+          <h1>Hi, I'm <em>Akhil.</em><br/>I make ideas<br/><span class="outline">happen.</span></h1>
+          <p class="hero-lede">I work where digital marketing, project management and technology meet — turning ideas into work that moves businesses forward.</p>
+          <div class="hero-actions"><a class="button button-light" href="#projects">Explore my work <span>↘</span></a><a class="text-link" href="#about">A little about me <span>↗</span></a></div>
+          <div class="hero-meta"><span>BASED IN INDIA</span><span>OPEN TO GOOD IDEAS</span></div>
+        </div>
+        <div class="hero-visual">
+          <div class="portrait-frame">
+            <img src="/akhil-portrait.webp" alt="Akhil holding a glass, wearing a black hoodie" onerror="this.style.display='none';this.parentElement.classList.add('portrait-pending')" />
+            <div class="portrait-fallback"><span>AK</span><small>PORTRAIT IMAGE</small></div>
+            <div class="portrait-index">01 / THE PERSON</div>
+          </div>
+          <div class="orbit orbit-one"></div><div class="orbit orbit-two"></div>
+          <div class="visual-note">CURIOUS BY NATURE<br/>BUILDER BY CHOICE.</div>
+        </div>
+        <a class="scroll-cue" href="#about"><span></span> SCROLL TO EXPLORE</a>
+        <canvas id="hero-canvas" aria-hidden="true"></canvas>
+      </section>
+
+      <section class="about section" id="about">
+        <div class="section-kicker">01 — A LITTLE CONTEXT</div>
+        <div class="about-grid">
+          <h2>Not just one<br/>job title. <em>Many<br/>ways to make<br/>things work.</em></h2>
+          <div class="about-copy"><p class="large-copy">I'm a digital marketing professional and project manager with a growing interest in how technology and AI can make businesses work smarter.</p><p>My work moves between strategy and execution: understanding a business challenge, shaping a plan, coordinating the moving parts and making sure the work gets delivered.</p><p>I enjoy connecting the dots between marketing, people, platforms and practical business outcomes.</p><div class="about-tags"><span>STRATEGY</span><span>EXECUTION</span><span>TECHNOLOGY</span><span>GROWTH</span></div></div>
+        </div>
+      </section>
+
+      <section class="projects section" id="projects">
+        <div class="section-heading"><div><div class="section-kicker">02 — SELECTED WORK</div><h2>Work, in<br/><em>chapters.</em></h2></div><p>Four projects. Different challenges.<br/>A closer look at the work behind them.</p></div>
+        <div class="book-stage">
+          <div class="book-topline"><span>PROJECT JOURNAL / 2026</span><span id="book-count">01 — 04</span></div>
+          <div class="book">
+            <div class="book-spine"></div>
+            <article class="book-page active" data-page="0"><div class="page-number">CHAPTER 01</div><div class="page-content"><p class="page-type">DIGITAL MARKETING · WEB</p><h3>DigiClan</h3><p class="page-desc">An AI-powered digital marketing brand focused on strategy, marketing execution and digital solutions.</p><div class="page-bottom"><span>01 / 04</span><a href="https://digiclan.in/" target="_blank" rel="noreferrer">VISIT PROJECT ↗</a></div></div><div class="page-art art-digi"><span>DC</span><i></i></div></article>
+            <article class="book-page" data-page="1"><div class="page-number">CHAPTER 02</div><div class="page-content"><p class="page-type">DIGITAL EXPERIENCE · WEB</p><h3>Woofern</h3><p class="page-desc">A digital project built around its own brand, audience and online experience.</p><div class="page-bottom"><span>02 / 04</span><a href="https://www.woofern.com/" target="_blank" rel="noreferrer">VISIT PROJECT ↗</a></div></div><div class="page-art art-woo"><span>W.</span><i></i></div></article>
+            <article class="book-page" data-page="2"><div class="page-number">CHAPTER 03</div><div class="page-content"><p class="page-type">LOCAL SERVICES · WEB</p><h3>White & Shine</h3><p class="page-desc">A cleaning brand website for the Brisbane market, shaped around trust, clarity and service presentation.</p><div class="page-bottom"><span>03 / 04</span><a href="https://whiteandshinecleaning.com.au/" target="_blank" rel="noreferrer">VISIT PROJECT ↗</a></div></div><div class="page-art art-shine"><span>W<span>&</span>S</span><i></i></div></article>
+            <article class="book-page" data-page="3"><div class="page-number">CHAPTER 04</div><div class="page-content"><p class="page-type">BUSINESS · WEB</p><h3>Resources Groups</h3><p class="page-desc">A business website project focused on presenting the organisation and its services online.</p><div class="page-bottom"><span>04 / 04</span><a href="https://resourcesgroups.com/" target="_blank" rel="noreferrer">VISIT PROJECT ↗</a></div></div><div class="page-art art-resource"><span>R<span>G</span></span><i></i></div></article>
+          </div>
+          <div class="book-controls"><button id="prev-page" aria-label="Previous project" disabled>← <span>PREVIOUS</span></button><div class="book-progress"><span id="book-progress"></span></div><button id="next-page" aria-label="Next project"><span>NEXT</span> →</button></div>
+          <p class="book-hint">SCROLL OR USE THE ARROWS TO TURN THE PAGES</p>
+        </div>
+      </section>
+
+      <section class="skills section" id="skills">
+        <div class="section-kicker">03 — THE TOOLKIT</div><div class="skills-heading"><h2>Different tools.<br/><em>One bigger picture.</em></h2><p>My skill set sits across marketing, management and implementation.</p></div>
+        <div class="skill-list">
+          <div class="skill-row"><span class="skill-no">01</span><h3>Digital Marketing</h3><p>SEO · SEM · Meta Ads · Google Ads · Performance Marketing · Strategy</p><span class="skill-arrow">↗</span></div>
+          <div class="skill-row"><span class="skill-no">02</span><h3>Project Management</h3><p>Planning · Coordination · Client Communication · Delivery · Vendor Management</p><span class="skill-arrow">↗</span></div>
+          <div class="skill-row"><span class="skill-no">03</span><h3>Web & Analytics</h3><p>WordPress · Elementor · GA4 · GTM · Conversion Tracking · Website Audits</p><span class="skill-arrow">↗</span></div>
+          <div class="skill-row"><span class="skill-no">04</span><h3>AI & Automation</h3><p>Prompt Engineering · AI Implementation · Workflow Automation · CRM · Funnels</p><span class="skill-arrow">↗</span></div>
+        </div>
+      </section>
+
+      <section class="workflow section" id="workflow"><div class="section-kicker">04 — HOW I WORK</div><h2>Clarity first.<br/><em>Then momentum.</em></h2><div class="workflow-grid"><div><span>01</span><h3>Understand</h3><p>Get clear on the problem, the people and the goal.</p></div><div><span>02</span><h3>Plan</h3><p>Turn the objective into a practical direction and roadmap.</p></div><div><span>03</span><h3>Execute</h3><p>Bring the right people, tools and actions together.</p></div><div><span>04</span><h3>Improve</h3><p>Review what is working and refine what comes next.</p></div></div></section>
+
+      <section class="contact section" id="contact"><div class="section-kicker">05 — YOUR TURN</div><p class="contact-overline">HAVE SOMETHING IN MIND?</p><h2>Let's make<br/><em>it happen.</em></h2><a class="contact-email" href="mailto:digiclan007@gmail.com">digiclan007@gmail.com ↗</a><div class="contact-bottom"><span>AKHIL · DIGITAL / PROJECTS / TECHNOLOGY</span><a href="https://wa.me/917837313624" target="_blank" rel="noreferrer">WHATSAPP ↗</a><a href="#home">BACK TO TOP ↑</a></div></section>
+    </main>
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>
