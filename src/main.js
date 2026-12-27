@@ -56,9 +56,21 @@ prev.addEventListener('click', () => showPage(current - 1));
 next.addEventListener('click', () => showPage(current + 1));
 showPage(0);
 
-if (!reduceMotion) {
+if (!reduceMotion && window.matchMedia('(min-width: 701px)').matches) {
   ScrollTrigger.create({
-    trigger: '.book-stage', start: 'top 48%', end: 'bottom 48%',
+    trigger: '.book-stage',
+    start: 'top 18%',
+    end: () => '+=' + window.innerHeight * (pages.length - 1),
+    pin: true,
+    scrub: 0.35,
+    anticipatePin: 1,
+    onUpdate: self => showPage(Math.round(self.progress * (pages.length - 1)))
+  });
+} else if (!reduceMotion) {
+  ScrollTrigger.create({
+    trigger: '.book-stage',
+    start: 'top 65%',
+    end: 'bottom 35%',
     onEnter: () => showPage(Math.min(current + 1, pages.length - 1)),
     onEnterBack: () => showPage(Math.max(current - 1, 0))
   });
