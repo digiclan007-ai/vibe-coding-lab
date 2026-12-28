@@ -26,8 +26,11 @@ nav.querySelectorAll('a').forEach(link => link.addEventListener('click', () => {
 }));
 
 if (!reduceMotion) {
-  gsap.from('.hero-copy > *', { y: 26, opacity: 0, duration: 0.85, stagger: 0.11, ease: 'power3.out', delay: 0.15 });
-  gsap.from('.portrait-frame', { y: 35, opacity: 0, rotate: 2, duration: 1.1, ease: 'power3.out', delay: 0.35 });
+  gsap.from('.hero-intro > *', { y: 28, opacity: 0, duration: 1, stagger: 0.16, ease: 'power3.out', delay: 0.2 });
+  gsap.from('.orbit-card', { scale: 0.82, opacity: 0, duration: 0.8, stagger: 0.09, ease: 'back.out(1.4)', delay: 0.55 });
+  gsap.from('.portrait-placeholder', { y: 35, opacity: 0, duration: 1.1, ease: 'power3.out', delay: 0.35 });
+  gsap.to('.orbit-system', { rotation: 360, duration: 52, ease: 'none', repeat: -1 });
+  gsap.to('.orbit-card', { rotation: -360, duration: 52, ease: 'none', repeat: -1 });
   gsap.utils.toArray('.section-kicker, .about-grid > *, .section-heading > *, .skills-heading > *, .skill-row, .workflow-grid > *, .contact > *').forEach(el => {
     gsap.from(el, { y: 32, opacity: 0, duration: 0.75, ease: 'power2.out', scrollTrigger: { trigger: el, start: 'top 88%', once: true } });
   });
